@@ -17,7 +17,7 @@ Get-FileHash .\quanta-vpn-desktop-1.0.0-win64.zip -Algorithm SHA256
 ```
 Expected SHA-256:
 ```
-3cb9bd544f0d42aa19996c1b8abf0a316d79ee5353d7cae112451d91fe8f7c9f
+2ded604561364e387df8beb39714ba0698c1a00667878631e8fc5a10a4e0c3da
 ```
 
 ## Third-Party Components
