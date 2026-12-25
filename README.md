@@ -5,19 +5,19 @@ Official binary releases for Windows x64 (`quanta-vpn-desktop`).
 This repository is for **distribution, release notes, and checksum verification only**.
 The application client source code is proprietary (see [LICENSE](LICENSE) and [TRADEMARK.md](TRADEMARK.md)).
 
-## Latest Release: v1.0.2
+## Latest Release: v1.0.3
 
 Download from the **Releases** tab:
-- `quanta-vpn-desktop-1.0.2-win64.zip`
+- `quanta-vpn-desktop-1.0.3-win64.zip`
 - `SHA256SUMS.txt`
 
 ### Verify Checksum (PowerShell)
 ```powershell
-Get-FileHash .\quanta-vpn-desktop-1.0.2-win64.zip -Algorithm SHA256
+Get-FileHash .\quanta-vpn-desktop-1.0.3-win64.zip -Algorithm SHA256
 ```
 Expected SHA-256:
 ```
-fd7e0fb6f7946be56aa965c9d11c95e960fd0569e6248cb58bf7b3c99de7a4d1
+73f25c64b854a828e7538c5de09198df79d288eb98bdfa26c3af0edde8726e1f
 ```
 
 ## Third-Party Components
