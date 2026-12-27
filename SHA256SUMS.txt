@@ -1,1 +1,1 @@
-bac2699522641d85d621beafe75a27e538ed3817d93787012974dbe6997dd32e  quanta-vpn-desktop-1.0.2-win64.zip
+7c4bcc2520c728413f8cf9ab66a4cdd8ad194c3ad9f7f3ae7e5f42f7a6925633  quanta-vpn-desktop-1.0.3-win64.zip
